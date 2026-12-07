@@ -2,7 +2,7 @@
   "name": "aiocometd_ng",
   "package": "aiocometd-ng",
   "version": "1.0.0",
-  "title": "مكتبة aiocometd_ng — مكتبة aiocometd_ng للغة APL للغة APL",
+  "title": "مكتبة aiocometd_ng للغة APL",
   "description": "مكتبة aiocometd_ng للغة APL. كلمات عربية للغة APL تلف حزمة aiocometd_ng.",
   "entry": "aiocometd_ng_funcs.py",
   "license": "PSF-2.0",

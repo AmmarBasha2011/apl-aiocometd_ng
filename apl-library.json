@@ -1,0 +1,20 @@
+{
+  "name": "aiocometd_ng",
+  "package": "aiocometd-ng",
+  "version": "1.0.0",
+  "title": "مكتبة aiocometd_ng — مكتبة aiocometd_ng للغة APL للغة APL",
+  "description": "مكتبة aiocometd_ng للغة APL. كلمات عربية للغة APL تلف حزمة aiocometd_ng.",
+  "entry": "aiocometd_ng_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiocometd-ng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiocometd_ng"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiocometd_ng"
+}
